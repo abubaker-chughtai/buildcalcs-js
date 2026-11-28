@@ -1,0 +1,22 @@
+{
+  "name": "buildcalcs",
+  "version": "0.1.0",
+  "description": "Zero-dependency home improvement & DIY material estimators: concrete, paint, tile, drywall, flooring, mulch, roofing, fence.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["calculator", "construction", "diy", "home-improvement", "estimator", "concrete", "paint", "drywall", "roofing"],
+  "author": "Abubaker Chughtai",
+  "license": "MIT",
+  "homepage": "https://buildcalcs.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abubaker-chughtai/buildcalcs-js.git"
+  },
+  "bugs": "https://github.com/abubaker-chughtai/buildcalcs-js/issues",
+  "engines": { "node": ">=18" }
+}
