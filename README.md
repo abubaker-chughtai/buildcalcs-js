@@ -57,3 +57,4 @@ New calculators, metric-unit support and bug fixes are welcome — see [CONTRIBU
 ## License
 
 [MIT](LICENSE) © Abubaker Chughtai
+Built by Abubaker Chughtai — https://abubakerchughtai.me
