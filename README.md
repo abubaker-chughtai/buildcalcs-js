@@ -1,5 +1,7 @@
 # buildcalcs
 
+Try the free online calculators: https://buildcalcs.app
+
 Zero-dependency JavaScript library for home improvement and DIY material estimates — the same formulas that power [buildcalcs.app](https://buildcalcs.app).
 
 Most construction calculators online are closed web pages. `buildcalcs` puts the math in an open, tested package so developers can use it in their own apps, websites, and tools.
