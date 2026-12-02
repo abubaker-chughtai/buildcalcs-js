@@ -1,6 +1,6 @@
 {
   "name": "buildcalcs",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency home improvement & DIY material estimators: concrete, paint, tile, drywall, flooring, mulch, roofing, fence.",
   "type": "module",
   "main": "./src/index.js",
